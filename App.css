@@ -1,0 +1,62 @@
+/* App.css */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1fff1; /* light green background */
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  padding: 20px;
+}
+
+h2 {
+  color: #2d7a2d; /* dark green heading */
+}
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #5cb85c;
+  border-radius: 4px;
+  resize: none;
+  background-color: #ffffff;
+}
+
+button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+div.response-box {
+  margin-top: 20px;
+  background-color: #e6f5e6;
+  padding: 10px;
+  border-left: 5px solid #4caf50;
+}
+
+.card {
+  background-color: #e6f5e6;
+  padding: 15px;
+  border-radius: 6px;
+  margin: 15px auto;
+  max-width: 600px;
+  box-shadow: 0 0 5px rgba(0, 128, 0, 0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #2e7d32;
+}
+
